@@ -66,8 +66,15 @@ BOARD_KERNEL_PAGESIZE := 4096
 BOARD_KERNEL_IMAGE_NAME := Image
 
 TARGET_KERNEL_SOURCE := kernel/sony/sm8550
-TARGET_KERNEL_CONFIG := kalama_defconfig
+TARGET_KERNEL_CONFIG := \
+    gki_defconfig \
+    vendor/kalama_perf.config \
+    vendor/sony/kalama_perf.config
 TARGET_KERNEL_CLANG_VERSION := r563880c
+# Kalama is in the UM 5.15 family, whose default kernel version
+# (qcom_platform_defs.mk) is set before BoardConfigKernel.mk reads it
+# from the kernel Makefile.
+TARGET_KERNEL_VERSION := 6.6
 
 BOARD_VENDOR_KERNEL_MODULES_BLOCKLIST_FILE := $(COMMON_PATH)/modules.blocklist
 BOARD_VENDOR_KERNEL_MODULES_LOAD := $(strip $(shell cat $(COMMON_PATH)/modules.load))
@@ -83,8 +90,12 @@ TARGET_KERNEL_EXT_MODULES := \
     qcom/opensource/mm-drivers/hw_fence \
     qcom/opensource/mm-drivers/msm_ext_display \
     qcom/opensource/mm-drivers/sync_fence \
-    qcom/opensource/audio-kernel \
-    qcom/opensource/camera-kernel \
+    qcom/opensource/securemsm-kernel \
+    qcom/opensource/synx-kernel \
+    qcom/opensource/dsp-kernel \
+    qcom/opensource/spu-kernel \
+    qcom/opensource/data-kernel/drivers/smem-mailbox \
+    qcom/opensource/datarmnet-ext/mem \
     qcom/opensource/dataipa/drivers/platform/msm \
     qcom/opensource/datarmnet/core \
     qcom/opensource/datarmnet-ext/aps \
@@ -94,14 +105,15 @@ TARGET_KERNEL_EXT_MODULES := \
     qcom/opensource/datarmnet-ext/perf_tether \
     qcom/opensource/datarmnet-ext/sch \
     qcom/opensource/datarmnet-ext/wlan \
-    qcom/opensource/securemsm-kernel \
+    qcom/opensource/wlan/platform \
+    qcom/opensource/wlan/qcacld-3.0/.kiwi_v2 \
+    qcom/opensource/audio-kernel \
+    qcom/opensource/bt-kernel \
+    qcom/opensource/camera-kernel \
     qcom/opensource/display-drivers/msm \
     qcom/opensource/eva-kernel \
     qcom/opensource/video-driver \
     qcom/opensource/graphics-kernel \
-    qcom/opensource/wlan/platform \
-    qcom/opensource/wlan/qcacld-3.0/.kiwi_v2 \
-    qcom/opensource/bt-kernel \
     nxp/opensource/driver \
     cirrus/kernel-modules/cs35l45/sound/soc/codecs \
     cirrus/kernel-modules/cs40l25/drivers/misc \
