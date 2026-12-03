@@ -25,6 +25,7 @@ namespace_imports = [
     'vendor/qcom/opensource/commonsys-intf/display',
     'vendor/qcom/opensource/dataservices',
     'vendor/sony/sm8550-common',
+    'vendor/qcom/common/vendor/perf',
 ]
 
 
@@ -57,6 +58,7 @@ lib_fixups: lib_fixups_user_type = {
         'vendor.qti.hardware.limits@1.0',
         'vendor.qti.hardware.limits@1.1',
         'vendor.qti.hardware.limits@1.2',
+        'vendor.qti.qspmhal-V1-ndk',
     ): lib_fixup_vendor_suffix,
 }
 
