@@ -159,9 +159,17 @@ PRODUCT_PACKAGES += \
     android.hardware.graphics.mapper@4.0-impl-qti-display \
     init.qti.display_boot.rc \
     init.qti.display_boot.sh \
+    mapper.qti \
     vendor.qti.hardware.display.allocator-service \
     vendor.qti.hardware.display.composer-service \
-    vendor.qti.hardware.display.demura-service
+    vendor.qti.hardware.display.demura-service \
+    vendor.qti.hardware.display.snapalloc-impl
+
+DISPLAY_CORE_DIR := hardware/qcom-caf/sm8550/display-core
+PRODUCT_COPY_FILES += \
+    $(DISPLAY_CORE_DIR)/config/sdm_display_resolution_extn.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/sdm_display_resolution_extn.xml \
+    $(foreach f,camera cpu default display graphics ubwc video,$(DISPLAY_CORE_DIR)/snapalloc/resources/$(f)_alignments.json:$(TARGET_COPY_OUT_VENDOR)/etc/display/$(f)_alignments.json) \
+    $(DISPLAY_CORE_DIR)/snapalloc/resources/formats.json:$(TARGET_COPY_OUT_VENDOR)/etc/display/formats.json
 
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.touchscreen.multitouch.jazzhand.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.touchscreen.multitouch.jazzhand.xml
