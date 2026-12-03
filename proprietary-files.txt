@@ -615,24 +615,27 @@ vendor/bin/hw/android.hardware.gatekeeper@1.0-service-qti
 vendor/etc/init/android.hardware.gatekeeper@1.0-service-qti.rc
 vendor/lib64/hw/android.hardware.gatekeeper@1.0-impl-qti.so
 
-# Graphics (Adreno)
-vendor/lib64/egl/eglSubDriverAndroid.so|6a69e79e3fbaff0218f081deade0814efcccbe23
-vendor/lib64/egl/libEGL_adreno.so;SYMLINK=vendor/lib64/libEGL_adreno.so|f4e098bd570e20a8707ff1a3ab791275c93605f5
-vendor/lib64/egl/libGLESv1_CM_adreno.so|0e27ec4c52c7d68d99ee83cc8c8df41f7f9c786b
-vendor/lib64/egl/libGLESv2_adreno.so;SYMLINK=vendor/lib64/libGLESv2_adreno.so|4519b649bb76124faf03fe853533b301aeee4b91
-vendor/lib64/egl/libVkLayer_ADRENO_qprofiler.so|d4e16251642787e0915679376ea3980de2934bcd
-vendor/lib64/egl/libq3dtools_adreno.so;SYMLINK=vendor/lib64/libq3dtools_adreno.so|2a15f0e18e769d67e7f320d7b70c672ba6b06a40
-vendor/lib64/egl/libq3dtools_esx.so|88cd0efbfd35f02f2c0833641c528810486e4c8d
-vendor/lib64/libCB.so|096c1b3c333f7ed3369153d94f3d2f92e1ac20e4
-vendor/lib64/libOpenCL.so|3a75415c2b091c55632d03ec993e29910f982ae4
-vendor/lib64/libadreno_utils.so|e4172b6dc380b6801a1273b2183d499e14f55379
-vendor/lib64/libgpudataproducer.so|11d0e28b86775c4f3e8e6c3d8337b0db79b07aa0
-vendor/lib64/libgsl.so|74a0abda0c35f258b485053ff12d84b4015dc23a
-vendor/lib64/libkcl.so|5c6c9238fa3a1ad5cc1bf5f7f4311040525bde91
-vendor/lib64/libkernelmanager.so|64d1d789f6deaf3b0b8ccce27e6ecf8f05f1ea01
-vendor/lib64/libllvm-glnext.so|b0a983a57319c52e8e577e92197832cef4e085b4
-vendor/lib64/libllvm-qcom.so|55c4abef2bb27aa6c5e64e1fbe7c5a320abebba5
-vendor/lib64/libllvm-qgl.so|e764aadd5eaa06ae044ef1ccfbabe7c8f533fb73
+# Graphics (Adreno) - from PDX256 SHIMANTO-1.2.0-REL-261011-0741
+vendor/lib64/egl/eglSubDriverAndroid.so|a5afe1f3f951cb5960c9ec066786484cc90438f1
+vendor/lib64/egl/libEGL_adreno.so;SYMLINK=vendor/lib64/libEGL_adreno.so|897c8c5afdcf03271bcd42846de16888e9500a0a
+vendor/lib64/egl/libGLESv1_CM_adreno.so|55f8f9cde3c788a2ce3ccc19c08c0546d8fa53c6
+vendor/lib64/egl/libGLESv2_adreno.so;SYMLINK=vendor/lib64/libGLESv2_adreno.so|1ae508f17a83073894ec1810c718993b55be2310
+vendor/lib64/egl/libVkLayer_ADRENO_qprofiler.so|9446e97d4fa9238e8c0a727ed113621221b8b6ac
+vendor/lib64/egl/libq3dtools_adreno.so;SYMLINK=vendor/lib64/libq3dtools_adreno.so|8053615e4e3cae6cdc663c87b7fd1b0b340229ab
+vendor/lib64/egl/libq3dtools_esx.so|6fe7f669129fd6ad85733e15e8a6cc174b81d811
+vendor/lib64/libCB.so|ac867e1ea2670fff217dfb1eda2a78a48614a18c
+vendor/lib64/libOpenCL.so|27804ad1c01569d0c309f793885d46a78fe4e45f
+vendor/lib64/libOpenCL_adreno.so|f60ab5f2c8408e6c2810666fb9bcc2e1e5e9f200
+vendor/lib64/libadreno_app_profiles.so|e4647984d1915d04a116ba86ea56ecf4f8618237
+vendor/lib64/libadreno_compiler_cl.so|7db2979ada0b76c33189a155bd050689f1ad3b59
+vendor/lib64/libadreno_utils.so|69e7ad4eedc4dd0933f49dd4311bebcb38737d1f
+vendor/lib64/libgpudataproducer.so|826d4eff30b1886ddf9be5e73537953be0086030
+vendor/lib64/libgsl.so|123f2be5fe4c7862e0b6e1cbfe4ed59f5496fb07
+vendor/lib64/libkcl.so|6e68cc4028d3e796bf7754fac8c8826115d2ebbc
+vendor/lib64/libkernelmanager.so|173e7a5b2455acfe6494b49147b5e93b5a7c18bc
+vendor/lib64/libllvm-glnext.so|bc1baf8b94a06ea21440b939989a753879752721
+vendor/lib64/libllvm-qcom.so|d01d87b79735b1ded08729bc8aaa2b6f3f10c0a8
+vendor/lib64/libllvm-qgl.so|5c02dcf619274851192bb5f1863fe18e073e1808
 
 # Graphics (Adreno firmware)
 vendor/gpu/kbc/sequence_manifest.bin|d0569fdb8a2e659181a7c4369d8278cb99c92fca
@@ -640,8 +643,8 @@ vendor/gpu/kbc/unified_kbcs_32.bin|3974d521ecaddc8d2a7ef17b0b0972145f51850f
 vendor/gpu/kbc/unified_kbcs_64.bin|fbd4b1764ce941eb2bb2e377022c117d9506de52
 vendor/gpu/kbc/unified_ksqs.bin|e1174f1692be432f5ceca8f85ea669dbe667a2e7
 
-# Graphics (Vulkan)
-vendor/lib64/hw/vulkan.adreno.so|3e0723db2b1566dc48494f5e5e295a2b0a91a8f5
+# Graphics (Vulkan) - from PDX256 SHIMANTO-1.2.0-REL-261011-0741
+vendor/lib64/hw/vulkan.adreno.so|1eddf08e0846be481641bac01f4448584c8ea308
 
 # Hotword Enrollment
 product/priv-app/HotwordEnrollmentOKGoogleHEXAGON_WIDEBAND/HotwordEnrollmentOKGoogleHEXAGON_WIDEBAND.apk
