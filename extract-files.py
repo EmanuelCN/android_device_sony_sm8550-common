@@ -24,7 +24,6 @@ namespace_imports = [
     'vendor/qcom/opensource/commonsys/display',
     'vendor/qcom/opensource/commonsys-intf/display',
     'vendor/qcom/opensource/dataservices',
-    'vendor/qcom/common/vendor/adreno/t',
     'vendor/sony/sm8550-common',
 ]
 
