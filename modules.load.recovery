@@ -11,8 +11,6 @@ qcom_tsens.ko
 rpmh-regulator.ko
 bwmon.ko
 qcom-cpufreq-hw.ko
-sched-walt.ko
-thermal_pause.ko
 cpu_hotplug.ko
 clk-dummy.ko
 clk-qcom.ko
@@ -138,7 +136,6 @@ spss_utils.ko
 spcom.ko
 msm_performance.ko
 qcom_va_minidump.ko
-hung_task_enh.ko
 qti-fixed-regulator.ko
 qti-ocp-notifier.ko
 hvc_gunyah.ko
