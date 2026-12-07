@@ -66,10 +66,7 @@ BOARD_KERNEL_PAGESIZE := 4096
 BOARD_KERNEL_IMAGE_NAME := Image
 
 TARGET_KERNEL_SOURCE := kernel/sony/sm8550
-TARGET_KERNEL_CONFIG := \
-    gki_defconfig \
-    vendor/kalama_perf.config \
-    vendor/sony/kalama_perf.config
+TARGET_KERNEL_CONFIG := kalama_defconfig
 TARGET_KERNEL_CLANG_VERSION := r563880c
 # Kalama is in the UM 5.15 family, whose default kernel version
 # (qcom_platform_defs.mk) is set before BoardConfigKernel.mk reads it
