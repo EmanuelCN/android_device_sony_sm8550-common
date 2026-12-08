@@ -49,7 +49,6 @@ sps_drv.ko
 spss_utils.ko
 spcom.ko
 msm_performance.ko
-qcom_va_minidump.ko
 qti-fixed-regulator.ko
 qti-ocp-notifier.ko
 hvc_gunyah.ko
@@ -102,7 +101,6 @@ qti_cpufreq_cdev.ko
 qti_devfreq_cdev.ko
 qti_userspace_cdev.ko
 sdpm_clk.ko
-qcom_edac.ko
 qcom_lpm.ko
 leds-qti-flash.ko
 leds-qti-tri-led.ko
