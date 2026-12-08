@@ -68,6 +68,12 @@ persist.vendor.ims.disableDebugLogs=1
 persist.vendor.ims.disableIMSLogs=1
 persist.vendor.ims.disableQXDMLogs=1
 
+# LMKD
+ro.lmk.psi_partial_stall_ms=100
+ro.lmk.swap_compression_ratio=3
+ro.lmk.relaxed_available_memory=true
+ro.lmk.lowmem_min_oom_score=1001
+
 # Media
 media.stagefright.enable-player=true
 media.stagefright.enable-http=true
