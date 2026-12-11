@@ -102,13 +102,6 @@ echo "209715200" > /proc/sys/vm/dirty_bytes
 # Disable page cluster.
 echo "0" > /proc/sys/vm/page-cluster
 
-# Disable transparent hugepage.
-echo "0" > /sys/kernel/mm/transparent_hugepage/khugepaged/defrag
-echo "never" > /sys/kernel/mm/transparent_hugepage/defrag
-echo "never" > /sys/kernel/mm/transparent_hugepage/enabled
-echo "never" > /sys/kernel/mm/transparent_hugepage/shmem_enabled
-echo "0" > /sys/kernel/mm/transparent_hugepage/use_zero_page
-
 # Set compact_unevictable_allowed to 0 in order to avoid potential stalls that can occur during compactions of unevictable pages, preempt_rt sets it to 0.
 echo "0" > /proc/sys/vm/compact_unevictable_allowed
 
