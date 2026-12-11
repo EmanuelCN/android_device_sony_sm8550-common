@@ -117,7 +117,6 @@ echo "0" > /proc/sys/vm/oom_dump_tasks
 echo "2" > /proc/sys/kernel/sched_pelt_multiplier
 
 # Configure uclamp.
-echo "1" > /dev/cpuctl/top-app/cpu.uclamp.latency_sensitive
 echo "100" > /dev/cpuctl/foreground/cpu.uclamp.max
 echo "30" > /dev/cpuctl/background/cpu.uclamp.max
 echo "50" > /dev/cpuctl/system-background/cpu.uclamp.max
