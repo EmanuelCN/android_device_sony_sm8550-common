@@ -48,7 +48,6 @@ gh_tlmm_vm_mem_access.ko
 sps_drv.ko
 spss_utils.ko
 spcom.ko
-msm_performance.ko
 qti-fixed-regulator.ko
 qti-ocp-notifier.ko
 hvc_gunyah.ko
