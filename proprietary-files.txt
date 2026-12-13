@@ -413,24 +413,8 @@ vendor/etc/init/vendor.qti.diag.rc
 vendor/lib64/libdiag.so
 vendor/lib64/vendor.qti.diaghal@1.0.so;MODULE_SUFFIX=_vendor
 
-# Display (HDR)
-vendor/lib64/libhdr_backlight_adapter.so|bc63f13a2ed73c2d9da25afec0e925842968a791
-vendor/lib64/libhdr_tm.so|4395b0123072b4fda1cb6e8816bc95f38760db8a
-
 # Display (HWC)
-vendor/bin/qdcmss|1578f4866f3f01920eb9f708cf433686b5e88dd9
-vendor/etc/init/qdcmss.rc|53d78d686678c4f923a9ec4ace7d4d3575b13788
 vendor/etc/snapdragon_color_libs_config.xml
-vendor/lib64/libbacklight-calib.so|960969b0c696adc9c5709b93eb1b82b2eb829523
-vendor/lib64/libdigital-dimming.so|e5aa6e0b4899766fe5b7eb1aae9c71470840da76
-vendor/lib64/libdpps.so|3b7c22595f1e974f44e4946db53f870e66e75a6f
-vendor/lib64/libgame_enhance.so;DISABLE_CHECKELF|be1767306cb3be987ef5df3d6a76df2181d6819c
-vendor/lib64/libmemutils.so;DISABLE_CHECKELF|c66a080b7dcfc810039a8f10f536824c94af1903
-vendor/lib64/libqdcm-algo.so|75cf6b8a20b4d0a9852ba82d9bdf1246717354d5
-vendor/lib64/libqdcm-json-mode-parser.so|052471d6fbf778e97fc3181a6cbaa21e362a9da7
-vendor/lib64/libqdcm-mode-parser.so|0dee919d0a792e78af2c6a9015e2076060d04dad
-vendor/lib64/libsnapdragoncolor-manager.so|4bea67cd99a374a680738da8d84511ac8837ee69
-vendor/lib64/libsnapdragoncolor-qdcm.so|5d50c774d34c5e72319952088f96bceacbfafef7
 vendor/lib64/libvmmem.so
 vendor/lib64/vendor.qti.hardware.qdutils_disp@1.0.so
 
@@ -446,26 +430,45 @@ vendor/etc/display/DPU820.xml|269dfeca6914f464fad8c058030e140e702674ea
 vendor/etc/display/DPU8__.xml|80ce92b8458cf82bc27a92aeb11724a62010ecbc
 vendor/etc/display/DPU9__.xml|691b8c27d488efb486520ecda6a7b52c1d4fa582
 vendor/etc/display/advanced_sf_offsets.xml
-vendor/lib64/libclstc_hdr.so
-vendor/lib64/libintervmipc.so;DISABLE_CHECKELF|132c4d15fdb49001c3a964963526e5bc3f2f
-vendor/lib64/libqrtrclient.so;DISABLE_CHECKELF|fba9de51dd288cd7d346cc8317116ce1a4f79a24
 vendor/lib64/libSonyDisplayProperties.so
 
-# Display (SDM) - From Motorola rtwo_g-user 14 U1TR34.8-30-13 c6cfc-4ed033 release-keys - RETAIL
-vendor/lib64/libclstc_algorithm_adapter.so|3f92b1372bb5d733254d51fd44eafc4557e81477
-vendor/lib64/libclstc_gcp_adapter.so|496bb018995bd97913962c1adf758abd064ec5c3
-vendor/lib64/libclstc_tm.so|88225297f0198e3fc082e568c64e81756b5816db
-vendor/lib64/libdisplayqos.so|cdb254b7dbea6e127118202e62a8f991de15e386
-vendor/lib64/libdisplayskuutils.so|3698e4d196b0db6616fcc56b4014e9f55e5c203f
-vendor/lib64/libqseed3.so|20ed2c8050c3022e8381fa7ebc9f1108b77ac70f
-vendor/lib64/librcmask.so|0678c239f7329f9ba77bf7b4940cd3a91ae20c1c
-vendor/lib64/libsdm-color.so|8b89055f3508c34fbb858146c6764da21fff57cf
-vendor/lib64/libsdm-colormgr-algo.so|df253570b62302087d727283a1f07118e0b499ee
-vendor/lib64/libsdm-disp-vndapis.so|b79fe28b7476099830dadb0e55213327afe62c26
-vendor/lib64/libsdmextension.so|9dd9ca596b2855987e33d60bedf2e9358178a2bb
-vendor/lib64/libtestutils.so|0d541901b4beea3134914b2d68868c52405283fc
-vendor/lib64/libtinyxml2_1.so|6d273d620a91be40007c3ec77bc8769b3929b364
-vendor/lib64/libvmfilexfer.so;DISABLE_CHECKELF|6b8b0686a5d512431ff42a1fac23965cab8bce83
+# Display (SDM, HDR and color post-processing) - from PDX256 SHIMANTO-1.2.0-REL-261011-0741
+vendor/bin/hw/vendor.qti.hardware.display.color-service|a2e6eebced61741a57ed03db42d82d0add071894
+vendor/bin/ppd|fdb01b44b47b5c7c9db76126b29a26748221e598
+vendor/bin/qdcmss|4707c33b2d66881b6c1896968f6d94fc73806a45
+vendor/etc/init/qdcmss.rc|53d78d686678c4f923a9ec4ace7d4d3575b13788
+vendor/etc/init/vendor.qti.hardware.display.color-service.rc|c9e7bd7964270453b14a5f64d5d08cab4b71a274
+vendor/lib64/libbacklight-calib.so|ee75b55899956d554080f8f91ed857b6697d7454
+vendor/lib64/libclstc_algorithm_adapter.so|4e2073abda30014810668ac787b8a3d0e1a9e04f
+vendor/lib64/libclstc_gcp_adapter.so|4dce1e7b17c80ba8c0fe8301d8f4edf888925e37
+vendor/lib64/libclstc_hdr.so|0014aba453b473586a90d0c4c4b840a1667ffd3f
+vendor/lib64/libclstc_tm.so|3d04d0770d4d1aa2c46487fca22361a1a07fc71a
+vendor/lib64/libdigital-dimming.so|8e2b48a0017718e7714c27edaf778e88783908de
+vendor/lib64/libdisp-aba.so|da80e4b7c60f00a9dcad04c565503ef5caf39606
+vendor/lib64/libdisplayqos.so|53526367b84fa31f6255f29a1bb5b4b7fe03272f
+vendor/lib64/libdisplayskuutils.so|5f8da476e19868fbaad9cc021ae3e93107579714
+vendor/lib64/libdpps.so|7cfa2182b9933f7db1928c8ba441fc26c0c97d8b
+vendor/lib64/libgame_enhance.so|f922a5472e657f9d4fd4da8904e128663c306a2b
+vendor/lib64/libhdr_backlight_adapter.so|7d6910c3fc749557554d18830ec62f76a3cad022
+vendor/lib64/libhdr_tm.so|5f4a9260bd344d7c46b8d198d7f98774a8a66e60
+vendor/lib64/libintervmipc.so|653fa4ecd342d05a93cadf4ace59f2eb763436a9
+vendor/lib64/libmemutils.so|2b4fca2d620516e89815e99d8e4e80828265f83f
+vendor/lib64/libqdcm-algo.so|e81c20fad17f5c951301a86c0d7f1bec6b2bf9eb
+vendor/lib64/libqdcm-json-mode-parser.so|c081fbf016a1038094778d58926f26e31d0b4df5
+vendor/lib64/libqdcm-mode-parser.so|26ce9588917a951b12dccb31fd899a5c18633a5f
+vendor/lib64/libqrtrclient.so|c764b4a7c9994f9c8562687b6d35f11994a3fb78
+vendor/lib64/libqseed3.so|eccb922d5bf8c8ef2721507164bf195cf822d210
+vendor/lib64/librcmask.so|52f54c8864d48bcea2b7010720554c9217fe5821
+vendor/lib64/libsdm-brightnessaware-parser.so|f21803b3e5f53d4bfdf4b29f64ed25880fa2ccb7
+vendor/lib64/libsdm-color.so|248b057d352a3bca858424c5dd28c49997a22c34
+vendor/lib64/libsdm-colormgr-algo.so|1c9f9f6c9df1373dd38a76fcd663f9ae57dd4ae7
+vendor/lib64/libsdm-disp-vndapis.so|0f97655c000622ed589ca7772afcca6113ef4961
+vendor/lib64/libsdmextension.so|bef87c95be0b2913a40fb8c569b4462513d9897c
+vendor/lib64/libsnapdragoncolor-manager.so|f82c3fda16c8fdc4b3717a7b391596f2e175d7f7
+vendor/lib64/libsnapdragoncolor-qdcm.so|bcec22cb09e226b97134c141256899d6b80ab97d
+vendor/lib64/libtestutils.so|457ed0b7cb83439419c06dfb8d79db24724e6515
+vendor/lib64/libtinyxml2_1.so|b4d79225ca3b51a8c4cb356ee1154af1a8eda123
+vendor/lib64/libvmfilexfer.so|8164e3443f5f8d216ea4bcfe98279f7cca6bea31
 
 # Display (Sony)
 vendor/bin/hw/vendor.semc.hardware.display@2.5-service
@@ -488,21 +491,6 @@ vendor/etc/display/qdcm_calib_data_vtdr6130_amoled_cmd_mode_dsi_visionox_panel_w
 vendor/etc/display/qdcm_calib_data_vtdr6130_amoled_qsync_cmd_mode_dsi_visionox_panel_with_DSC.json
 vendor/etc/display/qdcm_calib_data_vtdr6130_amoled_qsync_video_mode_dsi_visionox_panel_with_DSC.json
 vendor/etc/display/qdcm_calib_data_vtdr6130_amoled_video_mode_dsi_visionox_panel_with_DSC.json
-
-# Display postprocessing
-vendor/bin/hw/vendor.display.color@1.0-service
-vendor/bin/ppd
-vendor/etc/init/vendor.display.color@1.0-service.rc
-vendor/lib64/libdisp-aba.so
-vendor/lib64/vendor.display.color@1.0.so
-vendor/lib64/vendor.display.color@1.1.so
-vendor/lib64/vendor.display.color@1.2.so
-vendor/lib64/vendor.display.color@1.3.so
-vendor/lib64/vendor.display.color@1.4.so
-vendor/lib64/vendor.display.color@1.5.so
-vendor/lib64/vendor.display.color@1.6.so
-vendor/lib64/vendor.display.color@1.7.so
-vendor/lib64/vendor.display.postproc@1.0.so
 
 # ESE
 vendor/bin/hw/vendor.qti.esepowermanager@1.1-service

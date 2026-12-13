@@ -134,12 +134,10 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/bin/poweropt-service',
         'vendor/lib64/libaodoptfeature.so',
         'vendor/lib64/libapengine.so',
-        'vendor/lib64/libdpps.so',
         'vendor/lib64/liblearningmodule.so',
         'vendor/lib64/liboemcrypto.so',
         'vendor/lib64/libpowercore.so',
         'vendor/lib64/libpsmoptfeature.so',
-        'vendor/lib64/libsnapdragoncolor-manager.so',
         'vendor/lib64/libstandbyfeature.so',
         'vendor/lib64/libvideooptfeature.so',
     ): blob_fixup()
