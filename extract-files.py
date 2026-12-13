@@ -85,6 +85,10 @@ blob_fixups: blob_fixups_user_type = {
     .add_needed(
         'libc++_shared.so',
     ),
+    'vendor/etc/media_kalama/video_system_specs.json': blob_fixup()
+    .regex_replace(
+        '.*"libqc2vppfilter.so",\n', ''
+    ),
     'vendor/etc/msm_irqbalance.conf': blob_fixup()
     .regex_replace(
         'IGNORED_IRQ=27,23,38', 'IGNORED_IRQ=27,23,38,115,332'
