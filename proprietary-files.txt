@@ -316,10 +316,13 @@ vendor/lib64/hw/vendor.qti.hardware.capabilityconfigstore@1.0-impl.so
 
 # Connection Security
 vendor/bin/qwesd
-vendor/bin/ssgtzd
 vendor/etc/init/qwesd.rc
-vendor/etc/init/ssgtzd.rc
 vendor/etc/seccomp_policy/qwesd@2.0.policy
+
+# Connection Security - from PDX256 SHIMANTO-1.2.0-REL-261011-0741
+vendor/bin/ssgtzd|4bdd5c1c86a08175211294431305f1c46185b22e|2b53ea8a4acbde634f4e3c07d083b094f73ebb29
+vendor/etc/init/ssgtzd.rc|4dd5c2fd8cdda2b8b49891d2e39c139c7eb0dce1
+vendor/lib64/libtaautoload.so|f4518113682ae566a2a1de0393defc52d4200abc
 
 # Data
 vendor/bin/adpl

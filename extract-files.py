@@ -65,7 +65,10 @@ lib_fixups: lib_fixups_user_type = {
 blob_fixups: blob_fixups_user_type = {
     'vendor/lib64/libminksocket_vendor_pdx256.so': blob_fixup()
         .fix_soname(),
-    'vendor/lib64/libsdmextension.so': blob_fixup()
+    (
+        'vendor/bin/ssgtzd',
+        'vendor/lib64/libsdmextension.so',
+    ): blob_fixup()
         .replace_needed('libminksocket_vendor.so', 'libminksocket_vendor_pdx256.so'),
     'system/framework/WfdCommon.jar': blob_fixup()
         .apktool_patch('blob-patches/WfdCommon.patch'),
