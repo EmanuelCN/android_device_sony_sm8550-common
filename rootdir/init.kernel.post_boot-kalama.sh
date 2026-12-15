@@ -50,6 +50,7 @@ echo 0-2 > /dev/cpuset/restricted/cpus
 echo 0-2 > /dev/cpuset/background/cpus
 echo 0-2 > /dev/cpuset/system-background/cpus
 echo 0-6 > /dev/cpuset/foreground/cpus
+echo 0-6 > /dev/cpuset/foreground_window/cpus
 
 # Reset the RT boost, which is 1024 (max) by default.
 echo 0 > /proc/sys/kernel/sched_util_clamp_min_rt_default
@@ -133,6 +134,7 @@ echo "20480" > /dev/cpuctl/nnapi-hal/cpu.shares
 echo "20480" > /dev/cpuctl/rt/cpu.shares
 echo "20480" > /dev/cpuctl/top-app/cpu.shares
 echo "20480" > /dev/cpuctl/foreground/cpu.shares
+echo "20480" > /dev/cpuctl/foreground_window/cpu.shares
 echo "20480" > /dev/cpuctl/system/cpu.shares
 
 ### Disable debugging & logging ##
