@@ -96,6 +96,9 @@ echo "60" > /proc/sys/vm/swappiness
 # Reduce vm stat interval to reduce jitter.
 echo "20" > /proc/sys/vm/stat_interval
 
+# Watermark
+echo 70 > /proc/sys/vm/watermark_scale_factor
+
 # Tune dirty data writebacks.
 echo "52428800" > /proc/sys/vm/dirty_background_bytes
 echo "209715200" > /proc/sys/vm/dirty_bytes
