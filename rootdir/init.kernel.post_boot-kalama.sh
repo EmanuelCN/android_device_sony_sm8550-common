@@ -93,9 +93,6 @@ echo "ssg" > /sys/block/sdc/queue/scheduler
 # Set vm swapiness to 60.
 echo "60" > /proc/sys/vm/swappiness
 
-# Reduce vm stat interval to reduce jitter.
-echo "20" > /proc/sys/vm/stat_interval
-
 # Watermark
 echo 70 > /proc/sys/vm/watermark_scale_factor
 
